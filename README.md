@@ -2,6 +2,8 @@
 
 FreeDocx is a small, native macOS viewer and editor for `.docx` files. It saves edits directly to the same Word file, so you can send it back or work on it with an AI assistant that has local file access.
 
+[Download FreeDocx 1.0 Beta 2 for Mac (.dmg)](https://freedocx.thirdeyeds.com/downloads/FreeDocx-1.0-beta.2-macOS.dmg). Requires macOS 26.5 or later.
+
 Apple Pages opens a Word file as a Pages document. To get the edits back in Word format, export a separate `.docx` copy. [Apple’s conversion guide](https://support.apple.com/en-us/105050)
 
 [How to edit a Word document on Mac without Microsoft Word](https://freedocx.thirdeyeds.com/guides/edit-word-document-on-mac/)
