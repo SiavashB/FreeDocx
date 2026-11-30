@@ -34,7 +34,7 @@ Serpstat estimates average monthly searches over the past year. Similar phrases 
 | --- | --- | --- |
 | GitHub | The repository website field points to the homepage, and the README links to the guide. | Both links work for a signed-out reader. [FreeDocx on GitHub](https://github.com/SiavashB/FreeDocx) |
 | Studio portfolio | FreeDocx appears beside nano.md in Apps. The entry describes updating a résumé bullet and saving the Word file. | The portfolio links directly to FreeDocx. [Studio portfolio](https://thirdeyeds.com/portfolio#apps) |
-| Independent sites | After release, submit FreeDocx to AlternativeTo as an offline, open-source Mac editor. Offer a Mac software reviewer the sample résumé workflow. | Track published mentions and visits from each site. [AlternativeTo submission guidance](https://alternativeto.net/faq/) |
+| Independent sites | After release, submit FreeDocx to AlternativeTo as an offline, source-available Mac editor. Offer a Mac software reviewer the sample résumé workflow. | Track published mentions and visits from each site. [AlternativeTo submission guidance](https://alternativeto.net/faq/) |
 
 ## 4. Measure downloads and choose the next page · Through day 90
 

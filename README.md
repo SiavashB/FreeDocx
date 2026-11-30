@@ -58,3 +58,9 @@ Generated sample and test documents belong in the project-root `Test Documents/`
 ## Scope
 
 This is intentionally a basic rich-text editor. It currently projects the final section's page geometry and supports safe editing of ordinary paragraphs and lists. Paragraphs containing fields, drawings, embedded objects, footnote/endnote references, or other complex inline structures are preserved when untouched and rejected if an edit cannot be represented safely. Per-section layouts, tracked changes, headers and footers, advanced tables, and manual page/section-break editing are not yet exposed in the editor.
+
+## License
+
+FreeDocx is source-available under the [Sustainable Use License 1.0](LICENSE). You can use and modify it for personal, noncommercial, or internal business purposes. Redistribution must be free of charge and for noncommercial purposes.
+
+FreeDocx 1.0 Beta 1 shipped under the [MIT License](https://github.com/SiavashB/FreeDocx/blob/v1.0-beta.1/LICENSE). Third-party components carry their own licenses.
