@@ -35,7 +35,7 @@ Open `http://127.0.0.1:4173` to review the design.
 
 ## Cloudflare hosting
 
-The Cloudflare deployment uses the files in `website/public/`. The Worker name and custom domain are in [cloudflare.config.ts](cloudflare.config.ts). The deployment scripts place Cloudflare’s generated files in the project’s `Temp/freedocx-cloudflare/build/` folder.
+The Cloudflare deployment combines the static files in `website/public/` with `worker.mjs` using Cloudflare’s Build Output utilities. The Worker name and custom domain are in [cloudflare.config.ts](cloudflare.config.ts). The deployment scripts place Cloudflare’s generated files in the project’s `Temp/freedocx-cloudflare/build/` folder.
 
 Use a supported Node.js version listed in [package.json](package.json), such as Node 24.22.0. To install the publishing tool and check the release locally, run these commands from the project root.
 
@@ -47,7 +47,16 @@ npm run deploy:check
 
 For the public release, sign in to the Cloudflare account that manages `thirdeyeds.com` with `npx cf auth login` if needed. From `website/`, run `npm run deploy`. That command publishes the files to `freedocx.thirdeyeds.com`. Cloudflare creates the DNS record and provisions HTTPS for the custom domain. [Cloudflare custom domains](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/)
 
-The FreeDocx HTTP redirect is a Cloudflare Single Redirect scoped to `freedocx.thirdeyeds.com`. It preserves the path and query string. Both public pages are listed in `sitemap.xml`, which `robots.txt` references. [Live sitemap](https://freedocx.thirdeyeds.com/sitemap.xml)
+The FreeDocx HTTP redirect is a Cloudflare Single Redirect scoped to `freedocx.thirdeyeds.com`. It preserves the path and query string. The homepage and editing guide are listed in `sitemap.xml`, which `robots.txt` references. [Live sitemap](https://freedocx.thirdeyeds.com/sitemap.xml)
+
+## Website analytics
+
+After a visitor allows site analytics, pages send a same-origin view event and the
+download handler counts successful archive requests. A single host-only cookie
+recognizes the browser. Privacy settings let visitors withdraw consent and clear
+that ID. The website sends no Google Ads events. The server forwards events with
+its own `ANALYTICS_WRITE_KEY` Worker secret to the TEDS ingestion service. The
+FreeDocx tab in TEDS Admin shows these counts separately from nano.md.
 
 ## Private design preview
 

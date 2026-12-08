@@ -10,6 +10,7 @@
     "deploy": "sh deploy.sh"
   },
   "devDependencies": {
-    "cf": "1.0.0-rc.2"
+    "cf": "1.0.0-rc.2",
+    "@cloudflare/build-output-utils": "1.0.0-rc.1"
   }
 }

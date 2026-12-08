@@ -1,0 +1,16 @@
+.site-privacy {
+  box-sizing: border-box;
+  margin: 1rem auto;
+  padding: 1rem 1.25rem;
+  width: min(100% - 2rem, 64rem);
+  border: 1px solid currentColor;
+  border-radius: 0.35rem;
+  font: inherit;
+  color: inherit;
+}
+.site-privacy[hidden], [data-privacy-settings][hidden], .site-privacy [hidden] { display: none; }
+.site-privacy p { margin: 0.4rem 0; font-size: 0.9rem; }
+.site-privacy-options, .site-privacy-actions { display: flex; align-items: center; gap: 0.6rem 1rem; flex-wrap: wrap; margin-top: 0.6rem; }
+.site-privacy label { display: inline-flex; gap: 0.45rem; align-items: center; cursor: pointer; }
+.site-privacy button { padding: 0.4rem 0.8rem; color: inherit; background: transparent; border: 1px solid currentColor; border-radius: 0.25rem; font: inherit; cursor: pointer; }
+[data-privacy-settings] { background: none; border: 0; padding: 0; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
